@@ -1,10 +1,16 @@
-![Digital marketing agency in Nepal: megaphone with social media, video and analytics icons](cover.webp)
+![Digital marketing agency in Nepal guide cover: megaphone and social channel icons with the NepByte logo](cover.webp)
 
-# Digital Marketing Agency In Nepal: Complete Guide To Growing Your Business Online
+# Digital Marketing Agency In Nepal: Growth Guide
 
 A practical, people-first guide from [NepByte](https://nepbyte.com/) on choosing the right partner for **"Digital Marketing Agency In Nepal"**, with clear headings, an FAQ section and structured data.
 
 **Read the full article:** https://nepbyte.com/blog/digital-marketing-agency-in-nepal
+
+---
+
+## 🖼 Infographic
+
+![A simple first digital marketing plan for a small business](infographic.webp)
 
 ---
 
@@ -137,9 +143,9 @@ Looking For A Digital Marketing Agency In Nepal? Explore SEO, Social Media Marke
 
 # 📚 More Guides From NepByte
 
-- [IT Company In Nepal: How To Choose The Right Technology Partner For Your Business](https://nepbyte.com/blog/it-company-in-nepal)
-- [Web Development Company In Nepal: Complete Guide To Building A Professional Business Website](https://nepbyte.com/blog/web-development-company-in-nepal)
-- [SEO Company In Nepal: A Complete Guide To Growing Your Business On Google](https://nepbyte.com/blog/seo-company-in-nepal)
+- [IT Company In Nepal: Choosing The Right Partner](https://nepbyte.com/blog/it-company-in-nepal)
+- [Web Development Company In Nepal: Business Website Guide](https://nepbyte.com/blog/web-development-company-in-nepal)
+- [SEO Company In Nepal: Grow On Google](https://nepbyte.com/blog/seo-company-in-nepal)
 
 ---
 
